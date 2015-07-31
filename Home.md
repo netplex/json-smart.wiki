@@ -1,2 +1,2 @@
 Welcome to the json-smart wiki!
-[sample-remaping]
+[sample-remaping] (sample-remapping)
